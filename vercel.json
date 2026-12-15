@@ -12,6 +12,11 @@
       "permanent": true
     },
     {
+      "source": "/manufacturing",
+      "destination": "/engineering",
+      "permanent": true
+    },
+    {
       "source": "/healthcare-recruiting",
       "destination": "/",
       "permanent": true
