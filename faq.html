@@ -3,9 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Frequently Asked Questions | Streamline Recruiting</title>
-    <meta name="description" content="Find answers to common questions about Streamline Recruiting's direct-hire search services across Legal, Controls & Automation, and Civil Infrastructure.">
+    <title>2027 FAQ | Law Firm & Engineering Firm Permanent Search | Streamline Recruiting</title>
+    <meta name="description" content="Answers for law firms and engineering firms on 2027 permanent placements across legal, civil, MEP, structural, infrastructure, and AI data center buildouts, plus select in-house counsel and construction support.">
+    <link rel="canonical" href="https://slrsearch.com/faq.html">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="2027 FAQ | Streamline Recruiting">
+    <meta property="og:description" content="How Streamline Recruiting handles permanent placements for law firms and engineering firms in 2027.">
+    <meta property="og:url" content="https://slrsearch.com/faq.html">
 
     <!-- Google Tag Manager / Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YZ2NSWXYCR"></script>
@@ -14,6 +21,72 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-YZ2NSWXYCR');
+    </script>
+
+    <!-- Structured Data (SEO & GEO) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://slrsearch.com/#organization",
+          "name": "Streamline Recruiting",
+          "url": "https://slrsearch.com/",
+          "founder": {
+            "@id": "https://slrsearch.com/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://slrsearch.com/#person",
+          "name": "Jackie Curtsinger",
+          "jobTitle": "Founder, Fractional COO & Technical Recruiting Architect",
+          "sameAs": [
+            "https://www.linkedin.com/in/jackie-curtsinger/",
+            "https://medium.com/@jackiecurtsinger",
+            "https://www.amazon.com/stores/Jackie-Curtsinger/author/B0H3M398SP"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Who does Streamline Recruiting partner with in 2027?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Streamline Recruiting focuses on permanent placements for law firms and engineering firms across civil, MEP, structural, and infrastructure teams, including AI data center buildouts, with select support for in-house counsel and construction companies."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does your contingency model work for hiring leaders?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our searches operate on a contingency basis with zero upfront fees. You invest when we deliver a candidate your firm hires, backed by a replacement guarantee on every permanent placement."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How fast can we see vetted candidates?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Because we maintain active networks across legal practices and engineering disciplines, we typically deliver an initial vetted shortlist within 14 days once role priorities are clear."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you handle permanent placements or contract staffing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We specialize in permanent placements so law firms and engineering firms can build stable, long-term teams rather than relying on short-term contract turnover."
+              }
+            }
+          ]
+        }
+      ]
+    }
     </script>
 
     <!-- Tailwind CSS -->
@@ -78,12 +151,12 @@
         .accordion-content {
             max-height: 0;
             overflow: hidden;
-            transition: max-height 0.35s cubic-bezier(0, 1, 0, 1);
+            transition: max-height 0.35s ease;
         }
 
         .accordion-content.active {
-            max-height: 500px;
-            transition: max-height 0.35s ease-in-out;
+            max-height: 1400px;
+            transition: max-height 0.45s ease-in-out;
         }
 
         .accordion-icon {
@@ -100,7 +173,7 @@
     <!-- Navigation Header -->
     <header class="bg-navy-900 text-white sticky top-0 z-50 border-b border-navy-700 shadow-xl">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            
+
             <a href="index.html" class="logo-link flex items-center">
                 <img src="SLR Header.png" alt="Streamline Recruiting" class="logo-img">
             </a>
@@ -109,7 +182,6 @@
                 <a href="index.html" class="text-sm font-semibold text-slate-300 hover:text-cyan-400 transition-colors">Home</a>
                 <a href="legal.html" class="text-sm font-semibold text-slate-300 hover:text-cyan-400 transition-colors">Legal</a>
                 <a href="engineering.html" class="text-sm font-semibold text-slate-300 hover:text-cyan-400 transition-colors">Engineering</a>
-                <a href="civil.html" class="text-sm font-semibold text-slate-300 hover:text-cyan-400 transition-colors">Civil</a>
                 <a href="jobs.html" class="text-sm font-semibold text-slate-300 hover:text-cyan-400 transition-colors">Featured Jobs</a>
                 <a href="faq.html" class="text-sm font-bold text-cyan-400 border-b-2 border-cyan-400 pb-1 active">FAQ</a>
                 <a href="contact.html" class="bg-cyan-500 hover:bg-cyan-400 text-navy-900 text-xs font-extrabold uppercase px-4 py-2.5 rounded-md transition-all shadow-md">Contact</a>
@@ -117,7 +189,7 @@
 
             <!-- Mobile Menu Toggle Button -->
             <div class="md:hidden">
-                <button type="button" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="text-slate-300 hover:text-white focus:outline-none" aria-label="Toggle Navigation">
+                <button type="button" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="text-slate-300 hover:text-white focus:outline-none p-2" aria-label="Toggle Navigation">
                     <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                     </svg>
@@ -127,47 +199,58 @@
 
         <!-- Mobile Menu Dropdown -->
         <div id="mobile-menu" class="hidden md:hidden bg-navy-800 border-b border-navy-700 px-4 pt-2 pb-4 space-y-2">
-            <a href="index.html" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white">Home</a>
-            <a href="legal.html" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white">Legal</a>
-            <a href="engineering.html" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white">Engineering</a>
-            <a href="civil.html" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white">Civil</a>
-            <a href="jobs.html" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white">Featured Jobs</a>
-            <a href="faq.html" class="block px-3 py-2 text-base font-bold text-cyan-400 bg-navy-900 rounded">FAQ</a>
-            <a href="contact.html" class="block px-3 py-2 text-base font-bold text-cyan-400">Contact</a>
+            <a href="index.html" class="block px-3 py-2.5 text-base font-medium text-slate-300 hover:text-white">Home</a>
+            <a href="legal.html" class="block px-3 py-2.5 text-base font-medium text-slate-300 hover:text-white">Legal</a>
+            <a href="engineering.html" class="block px-3 py-2.5 text-base font-medium text-slate-300 hover:text-white">Engineering</a>
+            <a href="jobs.html" class="block px-3 py-2.5 text-base font-medium text-slate-300 hover:text-white">Featured Jobs</a>
+            <a href="faq.html" class="block px-3 py-2.5 text-base font-bold text-cyan-400 bg-navy-900 rounded">FAQ</a>
+            <a href="contact.html" class="block px-3 py-2.5 text-base font-bold text-cyan-400">Contact</a>
         </div>
     </header>
 
     <!-- Hero Section -->
     <section class="bg-navy-900 text-white relative overflow-hidden hero-glow border-b border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 text-center">
-            
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 text-center">
+
             <div class="inline-flex items-center space-x-2 bg-navy-800 border border-navy-600 px-3 py-1.5 rounded-full text-xs font-semibold text-cyan-400 mb-6">
                 <span class="w-2 h-2 rounded-full bg-cyan-400 badge-pulse"></span>
-                <span class="uppercase tracking-wider">Help & Resource Center</span>
+                <span class="uppercase tracking-wider">2027 Hiring & Search Guide</span>
             </div>
 
-            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight max-w-4xl mx-auto">
-                Frequently Asked <br/>
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400">Questions & Insights</span>
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight max-w-4xl mx-auto">
+                Answers for Law Firms & <br class="hidden sm:block"/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400">Engineering Firms in 2027</span>
             </h1>
 
-            <p class="text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto mt-6">
-                Everything you need to know about our specialized direct-hire placement model across Legal, Controls & Automation, and Civil Infrastructure.
+            <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto mt-6">
+                How Streamline Recruiting helps law firms and engineering firms make permanent placements across legal practices and civil, MEP, structural, and infrastructure teams, including AI data center buildouts, with select support for in-house counsel and construction companies.
             </p>
 
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#quick-search" class="w-full sm:w-auto bg-cyan-500 hover:bg-cyan-400 text-navy-900 font-extrabold uppercase text-xs tracking-wider px-7 py-4 rounded-lg transition-all shadow-lg">
+                    Start a Search Conversation →
+                </a>
+                <a href="legal.html" class="w-full sm:w-auto bg-navy-800 hover:bg-navy-700 text-white border border-navy-600 font-bold uppercase text-xs tracking-wider px-6 py-4 rounded-lg transition-all">
+                    Legal Practice
+                </a>
+                <a href="engineering.html" class="w-full sm:w-auto bg-navy-800 hover:bg-navy-700 text-white border border-navy-600 font-bold uppercase text-xs tracking-wider px-6 py-4 rounded-lg transition-all">
+                    Engineering Practice
+                </a>
+            </div>
+
             <!-- Key Quick Stats -->
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-3xl mx-auto mt-12 pt-8 border-t border-navy-800">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 max-w-3xl mx-auto mt-12 pt-8 border-t border-navy-800">
                 <div class="bg-navy-800/50 p-4 rounded-xl border border-navy-700">
-                    <span class="text-2xl font-black text-cyan-400 block">100% Free</span>
-                    <span class="text-xs text-slate-400 uppercase font-semibold">For Job Seekers</span>
+                    <span class="text-2xl font-black text-cyan-400 block">Permanent</span>
+                    <span class="text-xs text-slate-400 uppercase font-semibold">Long-Term Firm Hires</span>
                 </div>
                 <div class="bg-navy-800/50 p-4 rounded-xl border border-navy-700">
                     <span class="text-2xl font-black text-white block">Contingency</span>
-                    <span class="text-xs text-slate-400 uppercase font-semibold">Employer Risk-Free</span>
+                    <span class="text-xs text-slate-400 uppercase font-semibold">Pay When We Deliver</span>
                 </div>
                 <div class="bg-navy-800/50 p-4 rounded-xl border border-navy-700">
-                    <span class="text-2xl font-black text-cyan-400 block">10–14 Days</span>
-                    <span class="text-xs text-slate-400 uppercase font-semibold">Avg Shortlist Speed</span>
+                    <span class="text-2xl font-black text-cyan-400 block">14 Days</span>
+                    <span class="text-xs text-slate-400 uppercase font-semibold">Target Shortlist Speed</span>
                 </div>
             </div>
 
@@ -175,223 +258,265 @@
     </section>
 
     <!-- Main Content Section -->
-    <main class="flex-grow py-16 bg-slate-50">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <main class="flex-grow py-12 lg:py-16 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
             <!-- Category Filter Tabs -->
-            <div class="mb-12">
+            <div class="mb-10">
                 <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3" id="tab-container">
-                    <button onclick="filterCategory('all')" id="tab-all" class="tab-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-navy-900 text-cyan-400 shadow-md">
+                    <button onclick="filterCategory('all')" id="tab-all" class="tab-btn active px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-navy-900 text-cyan-400 shadow-md">
                         All Questions
                     </button>
-                    <button onclick="filterCategory('employers')" id="tab-employers" class="tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white text-slate-600 hover:bg-slate-100 border border-slate-200">
-                        For Employers
+                    <button onclick="filterCategory('employers')" id="tab-employers" class="tab-btn px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white text-slate-600 hover:bg-slate-100 border border-slate-200">
+                        For Firm Leaders
                     </button>
-                    <button onclick="filterCategory('candidates')" id="tab-candidates" class="tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white text-slate-600 hover:bg-slate-100 border border-slate-200">
+                    <button onclick="filterCategory('specializations')" id="tab-specializations" class="tab-btn px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white text-slate-600 hover:bg-slate-100 border border-slate-200">
+                        Legal & Engineering Roles
+                    </button>
+                    <button onclick="filterCategory('candidates')" id="tab-candidates" class="tab-btn px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white text-slate-600 hover:bg-slate-100 border border-slate-200">
                         For Candidates
-                    </button>
-                    <button onclick="filterCategory('specializations')" id="tab-specializations" class="tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white text-slate-600 hover:bg-slate-100 border border-slate-200">
-                        Specializations
                     </button>
                 </div>
             </div>
 
-            <!-- FAQ Accordions Container -->
-            <div class="space-y-10">
+            <!-- Two-Column Desktop / Stacked Mobile Layout: FAQs Left, Direct Lead Form Right -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
 
-                <!-- SECTION 1: FOR EMPLOYERS -->
-                <div class="faq-section" data-category="employers">
-                    <div class="flex items-center space-x-3 mb-6 pb-2 border-b-2 border-cyan-500">
-                        <div class="w-8 h-8 rounded-lg bg-navy-900 text-cyan-400 flex items-center justify-center font-black text-sm">01</div>
-                        <h2 class="text-xl sm:text-2xl font-black text-navy-900 tracking-tight">For Employers & Hiring Managers</h2>
+                <!-- FAQ Accordions Column -->
+                <div class="lg:col-span-7 space-y-10">
+
+                    <!-- SECTION 1: FOR FIRM LEADERS -->
+                    <div class="faq-section" data-category="employers">
+                        <div class="flex items-center space-x-3 mb-5 pb-2 border-b-2 border-cyan-500">
+                            <div class="w-8 h-8 rounded-lg bg-navy-900 text-cyan-400 flex items-center justify-center font-black text-sm">01</div>
+                            <h2 class="text-xl sm:text-2xl font-black text-navy-900 tracking-tight">For Law Firm & Engineering Firm Leaders</h2>
+                        </div>
+
+                        <div class="space-y-4">
+
+                            <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
+                                <button onclick="toggleAccordion('faq-1')" class="w-full px-5 sm:px-6 py-4 sm:py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
+                                    <span class="text-base sm:text-lg pr-4">Why focus on permanent placements for 2027 hiring?</span>
+                                    <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-1">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+                                    </div>
+                                </button>
+                                <div id="faq-1" class="accordion-content">
+                                    <div class="px-5 sm:px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
+                                        <p>Law firms and engineering firms win on institutional knowledge, client trust, and project continuity. Permanent placements help you build teams that stay through multi-year infrastructure and data center builds or growing legal practice groups rather than resetting every few months.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
+                                <button onclick="toggleAccordion('faq-2')" class="w-full px-5 sm:px-6 py-4 sm:py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
+                                    <span class="text-base sm:text-lg pr-4">How does your contingency model and guarantee work?</span>
+                                    <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-2">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+                                    </div>
+                                </button>
+                                <div id="faq-2" class="accordion-content">
+                                    <div class="px-5 sm:px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
+                                        <p>We work on a contingency model with zero upfront fees to start a search. You pay when we deliver a candidate your firm hires, and every placement includes a replacement guarantee so you can hire with confidence.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
+                                <button onclick="toggleAccordion('faq-3')" class="w-full px-5 sm:px-6 py-4 sm:py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
+                                    <span class="text-base sm:text-lg pr-4">Do we need a formal job description before reaching out?</span>
+                                    <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-3">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+                                    </div>
+                                </button>
+                                <div id="faq-3" class="accordion-content">
+                                    <div class="px-5 sm:px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
+                                        <p>Not at all. Many of our best searches start with a quick note about a bottleneck, an upcoming project award, or a practice area you plan to expand in 2027. We help clarify role scope once we talk.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
+                                <button onclick="toggleAccordion('faq-4')" class="w-full px-5 sm:px-6 py-4 sm:py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
+                                    <span class="text-base sm:text-lg pr-4">How quickly can we review vetted candidates?</span>
+                                    <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-4">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+                                    </div>
+                                </button>
+                                <div id="faq-4" class="accordion-content">
+                                    <div class="px-5 sm:px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
+                                        <p>Top attorneys and licensed engineers move quickly when the right opportunity opens. Once we align on your must-haves, we target a vetted shortlist in around 14 days so your team does not lose momentum.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
                     </div>
 
-                    <div class="space-y-4">
-                        
-                        <!-- Item 1 -->
-                        <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
-                            <button onclick="toggleAccordion('faq-1')" class="w-full px-6 py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
-                                <span class="text-base sm:text-lg pr-4">How does your contingency pricing model work?</span>
-                                <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-1">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
-                                </div>
-                            </button>
-                            <div id="faq-1" class="accordion-content">
-                                <div class="px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
-                                    <p>Our search services operate strictly on a performance-backed contingency basis. You only incur a fee when a candidate we present is successfully hired and starts work at your organization. There are zero upfront fees, retains, or hidden administrative costs to initiate a search with our desk.</p>
-                                </div>
-                            </div>
+                    <!-- SECTION 2: LEGAL & ENGINEERING SPECIALIZATIONS -->
+                    <div class="faq-section" data-category="specializations">
+                        <div class="flex items-center space-x-3 mb-5 pb-2 border-b-2 border-navy-900">
+                            <div class="w-8 h-8 rounded-lg bg-navy-900 text-cyan-400 flex items-center justify-center font-black text-sm">02</div>
+                            <h2 class="text-xl sm:text-2xl font-black text-navy-900 tracking-tight">Legal & Engineering Specializations</h2>
                         </div>
 
-                        <!-- Item 2 -->
-                        <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
-                            <button onclick="toggleAccordion('faq-2')" class="w-full px-6 py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
-                                <span class="text-base sm:text-lg pr-4">What is your typical turnaround time for providing candidate shortlists?</span>
-                                <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-2">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
-                                </div>
-                            </button>
-                            <div id="faq-2" class="accordion-content">
-                                <div class="px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
-                                    <p>Our specialized focus on Controls, Civil, and Technical Legal practices allows us to maintain pre-vetted, active candidate networks. For standard technical requisitions, you can expect an initial vetted shortlist within <strong>10 to 14 business days</strong>.</p>
+                        <div class="space-y-4">
+
+                            <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
+                                <button onclick="toggleAccordion('faq-5')" class="w-full px-5 sm:px-6 py-4 sm:py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
+                                    <span class="text-base sm:text-lg pr-4">Which legal roles and firm functions do you recruit for?</span>
+                                    <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-5">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+                                    </div>
+                                </button>
+                                <div id="faq-5" class="accordion-content">
+                                    <div class="px-5 sm:px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
+                                        <p>We partner with law firms across high-demand practice areas and firm operations, plus select in-house counsel support:</p>
+                                        <ul class="list-disc list-inside mt-2 space-y-1 text-slate-700 font-medium">
+                                            <li>Corporate immigration attorneys</li>
+                                            <li>Commercial real estate and data center real estate counsel</li>
+                                            <li>AI, privacy, and regulatory counsel</li>
+                                            <li>Corporate, commercial, and litigation attorneys</li>
+                                            <li>Lateral partners and select in-house counsel roles</li>
+                                            <li>Paralegals, legal operations, and law firm staff</li>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
 
-                        <!-- Item 3 -->
-                        <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
-                            <button onclick="toggleAccordion('faq-3')" class="w-full px-6 py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
-                                <span class="text-base sm:text-lg pr-4">What guarantee or replacement period do you offer?</span>
-                                <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-3">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
-                                </div>
-                            </button>
-                            <div id="faq-3" class="accordion-content">
-                                <div class="px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
-                                    <p>Every placement is backed by our standard 90-day replacement guarantee. If a placed candidate leaves or does not meet performance requirements within the guarantee window, we will source a qualified replacement candidate at no additional charge.</p>
+                            <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
+                                <button onclick="toggleAccordion('faq-6')" class="w-full px-5 sm:px-6 py-4 sm:py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
+                                    <span class="text-base sm:text-lg pr-4">What engineering disciplines and data center roles do you cover?</span>
+                                    <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-6">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+                                    </div>
+                                </button>
+                                <div id="faq-6" class="accordion-content">
+                                    <div class="px-5 sm:px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
+                                        <p>We recruit for engineering firms across civil, MEP, structural, and infrastructure teams, including AI data center buildouts, with select support for construction companies:</p>
+                                        <ul class="list-disc list-inside mt-2 space-y-1 text-slate-700 font-medium">
+                                            <li>Licensed civil and structural Professional Engineers (PEs)</li>
+                                            <li>MEP and AI data center infrastructure engineers</li>
+                                            <li>Water, utility, and power grid specialists</li>
+                                            <li>Land and site development project leads</li>
+                                            <li>Transportation and geotechnical engineers</li>
+                                            <li>Project engineers, CAD and BIM specialists, and firm staff</li>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
 
-                        <!-- Item 4 -->
-                        <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
-                            <button onclick="toggleAccordion('faq-4')" class="w-full px-6 py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
-                                <span class="text-base sm:text-lg pr-4">Do you handle contract or temporary staffing?</span>
-                                <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-4">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
-                                </div>
-                            </button>
-                            <div id="faq-4" class="accordion-content">
-                                <div class="px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
-                                    <p>No. Streamline Recruiting focuses exclusively on direct-hire, permanent placements. We build high-performing engineering, legal, and operational teams designed for long-term organizational retention.</p>
+                            <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
+                                <button onclick="toggleAccordion('faq-7')" class="w-full px-5 sm:px-6 py-4 sm:py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
+                                    <span class="text-base sm:text-lg pr-4">Do you recruit leadership and executive roles for these firms?</span>
+                                    <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-7">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+                                    </div>
+                                </button>
+                                <div id="faq-7" class="accordion-content">
+                                    <div class="px-5 sm:px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
+                                        <p>Yes. Beyond associates, counsel, and project engineers, we help firms place practice leaders, lateral partners, department heads, and senior operational or technical executives.</p>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
 
+                        </div>
                     </div>
+
+                    <!-- SECTION 3: FOR CANDIDATES -->
+                    <div class="faq-section" data-category="candidates">
+                        <div class="flex items-center space-x-3 mb-5 pb-2 border-b-2 border-cyan-500">
+                            <div class="w-8 h-8 rounded-lg bg-navy-900 text-cyan-400 flex items-center justify-center font-black text-sm">03</div>
+                            <h2 class="text-xl sm:text-2xl font-black text-navy-900 tracking-tight">For Attorneys, Engineers & Candidates</h2>
+                        </div>
+
+                        <div class="space-y-4">
+
+                            <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
+                                <button onclick="toggleAccordion('faq-8')" class="w-full px-5 sm:px-6 py-4 sm:py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
+                                    <span class="text-base sm:text-lg pr-4">Is there any cost to candidates, and how is confidentiality handled?</span>
+                                    <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-8">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+                                    </div>
+                                </button>
+                                <div id="faq-8" class="accordion-content">
+                                    <div class="px-5 sm:px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
+                                        <p>Working with Streamline Recruiting is free for candidates. We never share your name, resume, or current firm with a client without speaking with you first and getting your explicit approval.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
+                                <button onclick="toggleAccordion('faq-9')" class="w-full px-5 sm:px-6 py-4 sm:py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
+                                    <span class="text-base sm:text-lg pr-4">How can I see current openings or start a confidential conversation?</span>
+                                    <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-9">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+                                    </div>
+                                </button>
+                                <div id="faq-9" class="accordion-content">
+                                    <div class="px-5 sm:px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
+                                        <p>You can browse current roles on our <a href="jobs.html" class="text-cyan-600 font-semibold hover:underline">Featured Jobs</a> page or send a quick note through the form on this page to connect directly with our team.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
                 </div>
 
+                <!-- Direct Inbound Lead Capture Form Column -->
+                <div class="lg:col-span-5 lg:sticky lg:top-28" id="quick-search">
+                    <div class="bg-white rounded-2xl p-6 sm:p-8 text-slate-900 card-shadow border-2 border-cyan-400">
+                        <span class="text-xs font-black uppercase tracking-widest text-cyan-600 block mb-1">Inbound Search Desk</span>
+                        <h3 class="text-2xl font-black text-navy-900 tracking-tight">Start a Search Conversation</h3>
+                        <p class="text-sm text-slate-600 mt-1 mb-6">Hiring for a law firm or engineering firm in 2027? Share a quick note and we will follow up directly.</p>
 
-                <!-- SECTION 2: FOR CANDIDATES -->
-                <div class="faq-section" data-category="candidates">
-                    <div class="flex items-center space-x-3 mb-6 pb-2 border-b-2 border-navy-900">
-                        <div class="w-8 h-8 rounded-lg bg-navy-900 text-cyan-400 flex items-center justify-center font-black text-sm">02</div>
-                        <h2 class="text-xl sm:text-2xl font-black text-navy-900 tracking-tight">For Candidates & Job Seekers</h2>
-                    </div>
+                        <form action="https://formspree.io/f/mjgpkbyq" method="POST" class="space-y-4">
+                            <input type="hidden" name="_subject" value="2027 FAQ Lead - Streamline Recruiting">
 
-                    <div class="space-y-4">
-                        
-                        <!-- Item 5 -->
-                        <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
-                            <button onclick="toggleAccordion('faq-5')" class="w-full px-6 py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
-                                <span class="text-base sm:text-lg pr-4">Does it cost anything for candidates to work with Streamline Recruiting?</span>
-                                <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-5">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
-                                </div>
-                            </button>
-                            <div id="faq-5" class="accordion-content">
-                                <div class="px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
-                                    <p>No. Our career advisory, resume feedback, interview preparation, and placement services are <strong>100% free for job seekers</strong>. All fees are paid entirely by our hiring employers.</p>
-                                </div>
+                            <div>
+                                <label for="faq-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Full Name</label>
+                                <input type="text" id="faq-name" name="name" required placeholder="Your Name" class="w-full px-4 py-3 bg-slate-50 border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500">
                             </div>
-                        </div>
 
-                        <!-- Item 6 -->
-                        <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
-                            <button onclick="toggleAccordion('faq-6')" class="w-full px-6 py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
-                                <span class="text-base sm:text-lg pr-4">How is my confidential information handled if I am currently employed?</span>
-                                <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-6">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
-                                </div>
-                            </button>
-                            <div id="faq-6" class="accordion-content">
-                                <div class="px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
-                                    <p>We maintain absolute discretion. Your resume, portfolio, or identity will <strong>never</strong> be submitted to any client company without your explicit advance permission during a 1-on-1 consultation.</p>
-                                </div>
+                            <div>
+                                <label for="faq-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Work Email</label>
+                                <input type="email" id="faq-email" name="email" required placeholder="you@firm.com" class="w-full px-4 py-3 bg-slate-50 border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500">
                             </div>
-                        </div>
 
-                        <!-- Item 7 -->
-                        <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
-                            <button onclick="toggleAccordion('faq-7')" class="w-full px-6 py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
-                                <span class="text-base sm:text-lg pr-4">What industries and specialties do you focus on?</span>
-                                <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-7">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
-                                </div>
-                            </button>
-                            <div id="faq-7" class="accordion-content">
-                                <div class="px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
-                                    <p>We concentrate in three primary verticals:</p>
-                                    <ul class="list-disc list-inside mt-2 space-y-1 text-slate-700 font-medium">
-                                        <li><strong>Controls & Automation Engineering:</strong> PLC/HMI, Robotics, Computer Vision, SCADA.</li>
-                                        <li><strong>Civil Infrastructure & Heavy Engineering:</strong> Transportation, Utilities, Structural, Power Grid.</li>
-                                        <li><strong>Legal & Regulatory:</strong> In-house General Counsel, IP/Patent, AI Governance, Data Center Interconnection Counsel.</li>
-                                    </ul>
-                                </div>
+                            <div>
+                                <label for="faq-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Phone Number</label>
+                                <input type="tel" id="faq-phone" name="phone" required placeholder="(555) 000-0000" class="w-full px-4 py-3 bg-slate-50 border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500">
                             </div>
-                        </div>
 
-                    </div>
-                </div>
-
-
-                <!-- SECTION 3: SPECIALIZATIONS -->
-                <div class="faq-section" data-category="specializations">
-                    <div class="flex items-center space-x-3 mb-6 pb-2 border-b-2 border-cyan-500">
-                        <div class="w-8 h-8 rounded-lg bg-navy-900 text-cyan-400 flex items-center justify-center font-black text-sm">03</div>
-                        <h2 class="text-xl sm:text-2xl font-black text-navy-900 tracking-tight">Specializations & Technical Vetting</h2>
-                    </div>
-
-                    <div class="space-y-4">
-                        
-                        <!-- Item 8 -->
-                        <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
-                            <button onclick="toggleAccordion('faq-8')" class="w-full px-6 py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
-                                <span class="text-base sm:text-lg pr-4">How do you verify Professional Engineer (PE) licensure and technical competency?</span>
-                                <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-8">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
-                                </div>
-                            </button>
-                            <div id="faq-8" class="accordion-content">
-                                <div class="px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
-                                    <p>Our technical recruitment leads verify state licensure status directly through state licensing boards and verify NCEES record history. Furthermore, candidates undergo structured technical evaluations regarding hardware stacks, fieldbus protocols, and design software before submission.</p>
-                                </div>
+                            <div>
+                                <label for="faq-role" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">What Role Are You Hiring For?</label>
+                                <textarea id="faq-role" name="details" rows="3" required placeholder="e.g. Structural PE, data center counsel, lateral partner, or a quick question..." class="w-full px-4 py-3 bg-slate-50 border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 resize-none"></textarea>
                             </div>
-                        </div>
 
-                        <!-- Item 9 -->
-                        <div class="bg-white rounded-xl border border-slate-200 card-shadow overflow-hidden">
-                            <button onclick="toggleAccordion('faq-9')" class="w-full px-6 py-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 transition-colors focus:outline-none">
-                                <span class="text-base sm:text-lg pr-4">What types of legal roles do you place?</span>
-                                <div class="accordion-icon w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-navy-900 flex-shrink-0" id="icon-faq-9">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
-                                </div>
+                            <button type="submit" class="w-full py-4 bg-navy-900 hover:bg-navy-800 text-white font-extrabold uppercase text-xs tracking-wider rounded-lg transition-colors shadow-lg">
+                                Request Talent →
                             </button>
-                            <div id="faq-9" class="accordion-content">
-                                <div class="px-6 pb-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 bg-slate-50/50">
-                                    <p>Our Legal Desk places specialized attorneys and leadership across in-house Counsel, Lateral Partners, IP & Patent Prosecutors, Regulatory Compliance Leads, and Data Center Infrastructure Interconnection Counsel.</p>
-                                </div>
-                            </div>
-                        </div>
-
+                        </form>
                     </div>
                 </div>
 
             </div>
 
             <!-- Call To Action Banner -->
-            <div class="mt-16 bg-gradient-to-r from-navy-900 to-navy-800 rounded-2xl p-8 sm:p-10 text-white shadow-2xl border border-cyan-500/30 flex flex-col md:flex-row items-center justify-between gap-8">
-                <div class="max-w-xl">
-                    <span class="text-xs font-black uppercase tracking-widest text-cyan-400 block mb-2">Have a Specific Question?</span>
-                    <h3 class="text-2xl sm:text-3xl font-black text-white tracking-tight">Ready to Fill a Mission-Critical Role?</h3>
-                    <p class="text-slate-300 text-sm sm:text-base mt-2">Connect directly with our specialized recruitment team or explore our current featured positions.</p>
+            <div class="mt-16 bg-gradient-to-r from-navy-900 to-navy-800 rounded-2xl p-6 sm:p-10 text-white shadow-2xl border border-cyan-500/30 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                <div class="max-w-2xl">
+                    <span class="text-xs font-black uppercase tracking-widest text-cyan-400 block mb-2">Permanent Search Partners</span>
+                    <h3 class="text-2xl sm:text-3xl font-black text-white tracking-tight">Building Your Legal or Engineering Team in 2027?</h3>
+                    <p class="text-slate-300 text-sm sm:text-base mt-2">Explore our practice pages or connect with Streamline Recruiting to map out upcoming permanent hires.</p>
                 </div>
-                <div class="flex flex-col sm:flex-row gap-4 w-full md:w-auto">
+                <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
                     <a href="contact.html" class="bg-cyan-500 hover:bg-cyan-400 text-navy-900 text-center font-extrabold uppercase text-xs tracking-wider px-6 py-4 rounded-lg transition-all shadow-lg">
-                        Speak With Our Desk
+                        Contact Desk
                     </a>
                     <a href="jobs.html" class="bg-navy-800 hover:bg-navy-700 text-white border border-navy-600 text-center font-bold uppercase text-xs tracking-wider px-6 py-4 rounded-lg transition-all">
-                        View Featured Jobs
+                        Featured Jobs
                     </a>
                 </div>
             </div>
@@ -407,14 +532,14 @@
                     <a href="index.html" class="logo-link inline-block">
                         <img src="SLR Header.png" alt="Streamline Recruiting" class="logo-img">
                     </a>
-                    <p class="text-xs text-slate-400 max-w-sm leading-relaxed">Specialized technical search for Legal, Advanced Engineering, and Civil Infrastructure teams. Precision placements backed by performance guarantees.</p>
+                    <p class="text-xs text-slate-400 max-w-sm leading-relaxed">Permanent placements for law firms and engineering firms across legal, civil, MEP, structural, and infrastructure roles, including AI data center buildouts, with select support for in-house counsel and construction companies.</p>
                 </div>
                 <div>
                     <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-3">Practice Desks</h4>
                     <ul class="space-y-2 text-xs">
-                        <li><a href="engineering.html" class="hover:text-white transition-colors">Engineering & Controls</a></li>
-                        <li><a href="legal.html" class="hover:text-white transition-colors">Legal & Regulatory</a></li>
-                        <li><a href="civil.html" class="hover:text-white transition-colors">Civil Infrastructure</a></li>
+                        <li><a href="legal.html" class="hover:text-white transition-colors">Law Firms & Legal</a></li>
+                        <li><a href="engineering.html" class="hover:text-white transition-colors">Engineering Firms</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Insights & Articles</a></li>
                     </ul>
                 </div>
                 <div>
@@ -427,10 +552,9 @@
                 </div>
             </div>
             <div class="flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 space-y-4 sm:space-y-0">
-                <p>&copy; 2026 Streamline Recruiting. All rights reserved.</p>
+                <p>© 2027 Streamline Recruiting. All rights reserved.</p>
                 <p class="flex space-x-6">
-                    <a href="#" class="hover:text-slate-400 transition-colors">Privacy Policy</a>
-                    <a href="#" class="hover:text-slate-400 transition-colors">Terms of Service</a>
+                    <a href="contact.html" class="hover:text-slate-400 transition-colors">Privacy & SMS Terms</a>
                 </p>
             </div>
         </div>
@@ -441,7 +565,7 @@
         function toggleAccordion(id) {
             const content = document.getElementById(id);
             const icon = document.getElementById('icon-' + id);
-            
+
             const isOpen = content.classList.contains('active');
 
             if (isOpen) {
@@ -454,18 +578,16 @@
         }
 
         function filterCategory(category) {
-            // Update Tab Styles
             const buttons = document.querySelectorAll('.tab-btn');
             buttons.forEach(btn => {
-                btn.className = "tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white text-slate-600 hover:bg-slate-100 border border-slate-200";
+                btn.className = "tab-btn px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white text-slate-600 hover:bg-slate-100 border border-slate-200";
             });
 
             const activeTab = document.getElementById('tab-' + category);
             if (activeTab) {
-                activeTab.className = "tab-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-navy-900 text-cyan-400 shadow-md";
+                activeTab.className = "tab-btn active px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-navy-900 text-cyan-400 shadow-md";
             }
 
-            // Filter Sections
             const sections = document.querySelectorAll('.faq-section');
             sections.forEach(section => {
                 if (category === 'all' || section.getAttribute('data-category') === category) {
