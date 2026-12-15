@@ -7,9 +7,6 @@
     <loc>https://www.slrsearch.com/legal</loc>
   </url>
   <url>
-    <loc>https://www.slrsearch.com/manufacturing</loc>
-  </url>
-  <url>
     <loc>https://www.slrsearch.com/engineering</loc>
   </url>
   <url>
@@ -20,8 +17,5 @@
   </url>
   <url>
     <loc>https://www.slrsearch.com/contact</loc>
-  </url>
-  <url>
-    <loc>https://www.slrsearch.com/llms.txt</loc>
   </url>
 </urlset>
